@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0%20%28Init--only%29-blue)](https://lean-lang.org/)
 [![Axioms](https://img.shields.io/badge/Custom%20Axioms-0-brightgreen)](#verification)
+[![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR%20%234980-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4980)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 This directory contains a standalone, axiom-free Lean 4 (`v4.36.0`, `Init`-only, zero external imports) formalization and an independent Python stdlib verification script resolving four open theoretical questions from Section 4 (Conclusion, items 1, 2, 3, and 5) of:
