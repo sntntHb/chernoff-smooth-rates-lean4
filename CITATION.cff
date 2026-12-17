@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "FORM-21827: Exact Asymptotic Rates, Free-Term Ordering, and Lattice-Aliasing Oscillations for Chernoff Approximations of the Heat Semigroup"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/chernoff-smooth-rates-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
