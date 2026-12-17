@@ -1,0 +1,23 @@
+{
+  "title": "FORM-21827: Exact Asymptotic Rates, Free-Term Ordering, and Lattice-Aliasing Oscillations for Chernoff Approximations of the Heat Semigroup",
+  "description": "This directory contains a standalone, axiom-free Lean 4 (v4.36.0, Init-only, zero external imports) formalization and an independent Python stdlib verification script resolving four open theoretical questions from Section 4 (Conclusion, items 1, 2, 3, and 5) of:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2301.05284",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
